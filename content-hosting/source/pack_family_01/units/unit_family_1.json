@@ -1,0 +1,68 @@
+{
+  "unitId": "unit_family_1",
+  "title": "My Family",
+  "level": "beginner",
+  "lessons": [
+    {
+      "lessonId": "lesson_family_1",
+      "title": "Father, Mother, Sister",
+      "type": "vocabulary",
+      "items": [
+        {
+          "word": "Father",
+          "translation": "Ayah",
+          "audio": "father.mp3"
+        },
+        {
+          "word": "Mother",
+          "translation": "Ibu",
+          "audio": "mother.mp3"
+        },
+        {
+          "word": "Sister",
+          "translation": "Kakak Perempuan",
+          "audio": "sister.mp3"
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_family_2",
+      "title": "Brother, Grandpa, Grandma",
+      "type": "vocabulary",
+      "items": [
+        {
+          "word": "Brother",
+          "translation": "Kakak Laki-laki",
+          "audio": "brother.mp3"
+        },
+        {
+          "word": "Grandfather",
+          "translation": "Kakek",
+          "audio": "grandfather.mp3"
+        },
+        {
+          "word": "Grandmother",
+          "translation": "Nenek",
+          "audio": "grandmother.mp3"
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson_family_3",
+      "title": "Family Tree",
+      "type": "matching",
+      "items": [
+        {
+          "word": "My Father",
+          "translation": "Ayahku",
+          "image": "father.png"
+        },
+        {
+          "word": "My Mother",
+          "translation": "Ibuku",
+          "image": "mother.png"
+        }
+      ]
+    }
+  ]
+}

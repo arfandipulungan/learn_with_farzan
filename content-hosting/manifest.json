@@ -10,6 +10,56 @@
       "sizeBytes": 1024,
       "url": "packs/pack_animals_01_v1.0.0.zip",
       "sha256": "53cf729257478a9d27ce403e597545bb4af1ab8aa54d05c1994b0bdb1b07caa5"
+    },
+    {
+      "id": "pack_fruits_01",
+      "title": "Fruits & Colors",
+      "description": "Learn fruit names and colors.",
+      "level": "starter",
+      "version": "1.0.0",
+      "sizeBytes": 1024,
+      "url": "packs/pack_fruits_01_v1.0.0.zip",
+      "sha256": "3ab335a21ca6da5e2ebdda9fdc9f3ada443b7dcff4a0d14bfff4658b7bc37cd"
+    },
+    {
+      "id": "pack_colors_01",
+      "title": "Colors & Shapes",
+      "description": "Learn basic colors and shapes.",
+      "level": "starter",
+      "version": "1.0.0",
+      "sizeBytes": 1024,
+      "url": "packs/pack_colors_01_v1.0.0.zip",
+      "sha256": "e0910dde69a1324a434395fbb490e96cc8ae88fabfe2b0de8896e812c6aa9591"
+    },
+    {
+      "id": "pack_actions_01",
+      "title": "Action Words",
+      "description": "Learn daily action verbs.",
+      "level": "beginner",
+      "version": "1.0.0",
+      "sizeBytes": 1024,
+      "url": "packs/pack_actions_01_v1.0.0.zip",
+      "sha256": "cc44d94d86e503865157436f278c3d61c0d4fa8ff12fd07dcda40b249e3916ff"
+    },
+    {
+      "id": "pack_family_01",
+      "title": "Family & Friends",
+      "description": "Learn family member names.",
+      "level": "beginner",
+      "version": "1.0.0",
+      "sizeBytes": 1024,
+      "url": "packs/pack_family_01_v1.0.0.zip",
+      "sha256": "99978d71f7822fa4aebb4b08f372fb5c6e3c61aaeBCDD2114AFA65100F2D8933"
+    },
+    {
+      "id": "pack_school_01",
+      "title": "School Life",
+      "description": "Learn school objects and activities.",
+      "level": "explorer",
+      "version": "1.0.0",
+      "sizeBytes": 1024,
+      "url": "packs/pack_school_01_v1.0.0.zip",
+      "sha256": "25a2bf52d11032d98b08bc0a1dc71064b7b6d17303dda4faca0e924e25a54b3a"
     }
   ]
 }
