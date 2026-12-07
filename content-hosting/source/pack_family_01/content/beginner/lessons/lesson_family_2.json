@@ -1,0 +1,21 @@
+{
+    "steps":  [
+                  {
+                      "type":  0,
+                      "payload":  {
+                                      "itemId":  "vocab_family_4"
+                                  }
+                  }
+              ],
+    "id":  "lesson_family_2",
+    "skills":  [
+                   1
+               ],
+    "order":  2,
+    "unitId":  "unit_family_1",
+    "objective":  "Learn more family",
+    "objectiveId":  "obj_family_2",
+    "estimatedMinutes":  5,
+    "contentVersion":  1,
+    "title":  "Brother, Grandpa, Grandma"
+}

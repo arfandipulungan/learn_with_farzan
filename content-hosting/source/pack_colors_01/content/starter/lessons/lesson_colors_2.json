@@ -1,0 +1,21 @@
+{
+    "steps":  [
+                  {
+                      "type":  0,
+                      "payload":  {
+                                      "itemId":  "vocab_colors_4"
+                                  }
+                  }
+              ],
+    "id":  "lesson_colors_2",
+    "skills":  [
+                   1
+               ],
+    "order":  2,
+    "unitId":  "unit_colors_1",
+    "objective":  "Learn more colors",
+    "objectiveId":  "obj_colors_2",
+    "estimatedMinutes":  5,
+    "contentVersion":  1,
+    "title":  "Green, Orange, Purple"
+}

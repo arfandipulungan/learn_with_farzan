@@ -1,0 +1,17 @@
+{
+    "word":  "Walk",
+    "example":  {
+                    "id":  "Kami jalan ke sekolah.",
+                    "en":  "We walk to school."
+                },
+    "id":  "vocab_actions_3",
+    "meaningId":  "jalan",
+    "audioKey":  "walk",
+    "tags":  [
+                 "action",
+                 "beginner"
+             ],
+    "imageKey":  "walk",
+    "difficulty":  2,
+    "pronunciationHint":  "wawk"
+}

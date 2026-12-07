@@ -1,0 +1,13 @@
+{
+    "id":  "unit_colors_1",
+    "lessonIds":  [
+                      "lesson_colors_1",
+                      "lesson_colors_2",
+                      "lesson_colors_3"
+                  ],
+    "iconKey":  "colors",
+    "level":  "starter",
+    "contentVersion":  1,
+    "order":  1,
+    "title":  "Basic Colors"
+}

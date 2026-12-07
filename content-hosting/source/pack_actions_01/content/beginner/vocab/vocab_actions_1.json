@@ -1,0 +1,17 @@
+{
+    "word":  "Run",
+    "example":  {
+                    "id":  "Saya lari cepat.",
+                    "en":  "I run fast."
+                },
+    "id":  "vocab_actions_1",
+    "meaningId":  "lari",
+    "audioKey":  "run",
+    "tags":  [
+                 "action",
+                 "beginner"
+             ],
+    "imageKey":  "run",
+    "difficulty":  2,
+    "pronunciationHint":  "ruhn"
+}

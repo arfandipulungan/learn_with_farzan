@@ -1,0 +1,27 @@
+{
+    "steps":  [
+                  {
+                      "type":  1,
+                      "payload":  {
+                                      "itemId":  "vocab_family_1"
+                                  }
+                  },
+                  {
+                      "type":  1,
+                      "payload":  {
+                                      "itemId":  "vocab_family_2"
+                                  }
+                  }
+              ],
+    "id":  "lesson_family_3",
+    "skills":  [
+                   1
+               ],
+    "order":  3,
+    "unitId":  "unit_family_1",
+    "objective":  "Match family members",
+    "objectiveId":  "obj_family_3",
+    "estimatedMinutes":  5,
+    "contentVersion":  1,
+    "title":  "Family Matching"
+}

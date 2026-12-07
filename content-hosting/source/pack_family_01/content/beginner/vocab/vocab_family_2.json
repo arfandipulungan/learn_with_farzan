@@ -1,0 +1,17 @@
+{
+    "word":  "Mother",
+    "example":  {
+                    "id":  "Ibuku memasak.",
+                    "en":  "My mother cooks."
+                },
+    "id":  "vocab_family_2",
+    "meaningId":  "ibu",
+    "audioKey":  "mother",
+    "tags":  [
+                 "family",
+                 "beginner"
+             ],
+    "imageKey":  "mother",
+    "difficulty":  2,
+    "pronunciationHint":  "muh-ther"
+}

@@ -1,0 +1,27 @@
+{
+    "steps":  [
+                  {
+                      "type":  1,
+                      "payload":  {
+                                      "itemId":  "vocab_colors_1"
+                                  }
+                  },
+                  {
+                      "type":  1,
+                      "payload":  {
+                                      "itemId":  "vocab_colors_2"
+                                  }
+                  }
+              ],
+    "id":  "lesson_colors_3",
+    "skills":  [
+                   1
+               ],
+    "order":  3,
+    "unitId":  "unit_colors_1",
+    "objective":  "Match colors to objects",
+    "objectiveId":  "obj_colors_3",
+    "estimatedMinutes":  5,
+    "contentVersion":  1,
+    "title":  "Color Matching"
+}

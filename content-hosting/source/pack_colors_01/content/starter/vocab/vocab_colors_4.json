@@ -1,0 +1,17 @@
+{
+    "word":  "Green",
+    "example":  {
+                    "id":  "Rumputnya hijau.",
+                    "en":  "The grass is green."
+                },
+    "id":  "vocab_colors_4",
+    "meaningId":  "hijau",
+    "audioKey":  "green",
+    "tags":  [
+                 "color",
+                 "starter"
+             ],
+    "imageKey":  "green",
+    "difficulty":  1,
+    "pronunciationHint":  "green"
+}

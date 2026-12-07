@@ -1,0 +1,17 @@
+{
+    "word":  "Lion",
+    "example":  {
+                    "id":  "Singa mengaum.",
+                    "en":  "The lion roars."
+                },
+    "id":  "vocab_animals_1",
+    "meaningId":  "singa",
+    "audioKey":  "lion",
+    "tags":  [
+                 "animal",
+                 "starter"
+             ],
+    "imageKey":  "lion",
+    "difficulty":  1,
+    "pronunciationHint":  "ly-uhn"
+}

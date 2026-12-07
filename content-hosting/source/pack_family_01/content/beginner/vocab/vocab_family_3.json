@@ -1,0 +1,17 @@
+{
+    "word":  "Sister",
+    "example":  {
+                    "id":  "Kakakku baik.",
+                    "en":  "My sister is kind."
+                },
+    "id":  "vocab_family_3",
+    "meaningId":  "kakak perempuan",
+    "audioKey":  "sister",
+    "tags":  [
+                 "family",
+                 "beginner"
+             ],
+    "imageKey":  "sister",
+    "difficulty":  2,
+    "pronunciationHint":  "sis-ter"
+}

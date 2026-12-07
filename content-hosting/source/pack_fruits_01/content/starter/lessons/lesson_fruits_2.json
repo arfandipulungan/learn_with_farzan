@@ -1,0 +1,27 @@
+{
+    "steps":  [
+                  {
+                      "type":  0,
+                      "payload":  {
+                                      "itemId":  "vocab_fruits_3"
+                                  }
+                  },
+                  {
+                      "type":  0,
+                      "payload":  {
+                                      "itemId":  "vocab_fruits_4"
+                                  }
+                  }
+              ],
+    "id":  "lesson_fruits_2",
+    "skills":  [
+                   1
+               ],
+    "order":  2,
+    "unitId":  "unit_fruits_1",
+    "objective":  "Learn more fruits",
+    "objectiveId":  "obj_fruits_2",
+    "estimatedMinutes":  5,
+    "contentVersion":  1,
+    "title":  "Orange \u0026 Mango"
+}

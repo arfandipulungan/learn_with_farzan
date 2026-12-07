@@ -1,0 +1,17 @@
+{
+    "word":  "Elephant",
+    "example":  {
+                    "id":  "Gajah itu besar.",
+                    "en":  "The elephant is big."
+                },
+    "id":  "vocab_animals_2",
+    "meaningId":  "gajah",
+    "audioKey":  "elephant",
+    "tags":  [
+                 "animal",
+                 "starter"
+             ],
+    "imageKey":  "elephant",
+    "difficulty":  1,
+    "pronunciationHint":  "el-uh-fuhnt"
+}

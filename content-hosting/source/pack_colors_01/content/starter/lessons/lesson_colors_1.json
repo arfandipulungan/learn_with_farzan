@@ -1,0 +1,33 @@
+{
+    "steps":  [
+                  {
+                      "type":  0,
+                      "payload":  {
+                                      "itemId":  "vocab_colors_1"
+                                  }
+                  },
+                  {
+                      "type":  0,
+                      "payload":  {
+                                      "itemId":  "vocab_colors_2"
+                                  }
+                  },
+                  {
+                      "type":  0,
+                      "payload":  {
+                                      "itemId":  "vocab_colors_3"
+                                  }
+                  }
+              ],
+    "id":  "lesson_colors_1",
+    "skills":  [
+                   1
+               ],
+    "order":  1,
+    "unitId":  "unit_colors_1",
+    "objective":  "Learn primary colors",
+    "objectiveId":  "obj_colors_1",
+    "estimatedMinutes":  5,
+    "contentVersion":  1,
+    "title":  "Red, Blue, Yellow"
+}

@@ -1,0 +1,17 @@
+{
+    "word":  "Chair",
+    "example":  {
+                    "id":  "Saya duduk di kursi.",
+                    "en":  "I sit on a chair."
+                },
+    "id":  "vocab_school_4",
+    "meaningId":  "kursi",
+    "audioKey":  "chair",
+    "tags":  [
+                 "school",
+                 "explorer"
+             ],
+    "imageKey":  "chair",
+    "difficulty":  3,
+    "pronunciationHint":  "chair"
+}

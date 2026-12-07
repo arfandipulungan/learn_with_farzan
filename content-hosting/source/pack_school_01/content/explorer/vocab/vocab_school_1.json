@@ -1,0 +1,17 @@
+{
+    "word":  "Book",
+    "example":  {
+                    "id":  "Saya membaca buku.",
+                    "en":  "I read a book."
+                },
+    "id":  "vocab_school_1",
+    "meaningId":  "buku",
+    "audioKey":  "book",
+    "tags":  [
+                 "school",
+                 "explorer"
+             ],
+    "imageKey":  "book",
+    "difficulty":  3,
+    "pronunciationHint":  "book"
+}

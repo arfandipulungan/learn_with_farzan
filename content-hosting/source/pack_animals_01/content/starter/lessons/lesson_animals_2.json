@@ -1,0 +1,21 @@
+{
+    "steps":  [
+                  {
+                      "type":  0,
+                      "payload":  {
+                                      "itemId":  "vocab_animals_3"
+                                  }
+                  }
+              ],
+    "id":  "lesson_animals_2",
+    "skills":  [
+                   1
+               ],
+    "order":  2,
+    "unitId":  "unit_animals_1",
+    "objective":  "More wild animals",
+    "objectiveId":  "obj_animals_2",
+    "estimatedMinutes":  5,
+    "contentVersion":  1,
+    "title":  "Tiger \u0026 More"
+}

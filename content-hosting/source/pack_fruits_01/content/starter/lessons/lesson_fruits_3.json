@@ -1,0 +1,27 @@
+{
+    "steps":  [
+                  {
+                      "type":  1,
+                      "payload":  {
+                                      "itemId":  "vocab_fruits_1"
+                                  }
+                  },
+                  {
+                      "type":  1,
+                      "payload":  {
+                                      "itemId":  "vocab_fruits_2"
+                                  }
+                  }
+              ],
+    "id":  "lesson_fruits_3",
+    "skills":  [
+                   1
+               ],
+    "order":  3,
+    "unitId":  "unit_fruits_1",
+    "objective":  "Match fruits to images",
+    "objectiveId":  "obj_fruits_3",
+    "estimatedMinutes":  5,
+    "contentVersion":  1,
+    "title":  "Fruit Matching"
+}

@@ -1,0 +1,17 @@
+{
+    "word":  "Orange",
+    "example":  {
+                    "id":  "Saya suka jus jeruk.",
+                    "en":  "I like orange juice."
+                },
+    "id":  "vocab_fruits_3",
+    "meaningId":  "jeruk",
+    "audioKey":  "orange",
+    "tags":  [
+                 "fruit",
+                 "starter"
+             ],
+    "imageKey":  "orange",
+    "difficulty":  1,
+    "pronunciationHint":  "awr-inj"
+}

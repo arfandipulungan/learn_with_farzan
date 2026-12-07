@@ -1,0 +1,39 @@
+{
+    "steps":  [
+                  {
+                      "type":  0,
+                      "payload":  {
+                                      "itemId":  "vocab_school_1"
+                                  }
+                  },
+                  {
+                      "type":  0,
+                      "payload":  {
+                                      "itemId":  "vocab_school_2"
+                                  }
+                  },
+                  {
+                      "type":  0,
+                      "payload":  {
+                                      "itemId":  "vocab_school_3"
+                                  }
+                  },
+                  {
+                      "type":  0,
+                      "payload":  {
+                                      "itemId":  "vocab_school_4"
+                                  }
+                  }
+              ],
+    "id":  "lesson_school_1",
+    "skills":  [
+                   1
+               ],
+    "order":  1,
+    "unitId":  "unit_school_1",
+    "objective":  "Learn school items",
+    "objectiveId":  "obj_school_1",
+    "estimatedMinutes":  5,
+    "contentVersion":  1,
+    "title":  "Classroom Objects"
+}

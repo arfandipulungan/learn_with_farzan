@@ -1,0 +1,17 @@
+{
+    "word":  "Banana",
+    "example":  {
+                    "id":  "Pisang itu kuning.",
+                    "en":  "The banana is yellow."
+                },
+    "id":  "vocab_fruits_2",
+    "meaningId":  "pisang",
+    "audioKey":  "banana",
+    "tags":  [
+                 "fruit",
+                 "starter"
+             ],
+    "imageKey":  "banana",
+    "difficulty":  1,
+    "pronunciationHint":  "buh-nan-uh"
+}

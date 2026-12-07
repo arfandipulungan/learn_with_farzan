@@ -1,7 +1,7 @@
 {
-  "id": "pack_animals_01",
-  "title": "Animals & Nature",
-  "version": "1.0.0",
-  "level": "starter",
-  "minAppVersion": "1.0.0"
+    "title":  "Animals \u0026 Nature",
+    "minAppVersion":  "1.0.0",
+    "level":  "starter",
+    "id":  "pack_animals_01",
+    "version":  "1.0.0"
 }

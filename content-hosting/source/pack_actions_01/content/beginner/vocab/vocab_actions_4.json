@@ -1,0 +1,17 @@
+{
+    "word":  "Eat",
+    "example":  {
+                    "id":  "Saya makan nasi.",
+                    "en":  "I eat rice."
+                },
+    "id":  "vocab_actions_4",
+    "meaningId":  "makan",
+    "audioKey":  "eat",
+    "tags":  [
+                 "action",
+                 "beginner"
+             ],
+    "imageKey":  "eat",
+    "difficulty":  2,
+    "pronunciationHint":  "eet"
+}

@@ -1,0 +1,17 @@
+{
+    "word":  "Pen",
+    "example":  {
+                    "id":  "Saya menulis dengan pena.",
+                    "en":  "I write with a pen."
+                },
+    "id":  "vocab_school_2",
+    "meaningId":  "pena",
+    "audioKey":  "pen",
+    "tags":  [
+                 "school",
+                 "explorer"
+             ],
+    "imageKey":  "pen",
+    "difficulty":  3,
+    "pronunciationHint":  "pen"
+}

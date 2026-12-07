@@ -1,0 +1,17 @@
+{
+    "word":  "Red",
+    "example":  {
+                    "id":  "Apelnya merah.",
+                    "en":  "The apple is red."
+                },
+    "id":  "vocab_colors_1",
+    "meaningId":  "merah",
+    "audioKey":  "red",
+    "tags":  [
+                 "color",
+                 "starter"
+             ],
+    "imageKey":  "red",
+    "difficulty":  1,
+    "pronunciationHint":  "red"
+}

@@ -1,0 +1,28 @@
+{
+    "steps":  [
+                  {
+                      "type":  15,
+                      "payload":  {
+                                      "sentence":  "I read a book"
+                                  }
+                  },
+                  {
+                      "type":  15,
+                      "payload":  {
+                                      "sentence":  "We study English"
+                                  }
+                  }
+              ],
+    "id":  "lesson_school_3",
+    "skills":  [
+                   1,
+                   3
+               ],
+    "order":  3,
+    "unitId":  "unit_school_1",
+    "objective":  "School sentences",
+    "objectiveId":  "obj_school_3",
+    "estimatedMinutes":  5,
+    "contentVersion":  1,
+    "title":  "School Activities"
+}

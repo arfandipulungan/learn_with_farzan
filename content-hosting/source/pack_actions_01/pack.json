@@ -1,7 +1,7 @@
 {
-  "id": "pack_actions_01",
-  "title": "Action Words",
-  "version": "1.0.0",
-  "level": "beginner",
-  "minAppVersion": "1.0.0"
+    "title":  "Action Words",
+    "minAppVersion":  "1.0.0",
+    "level":  "beginner",
+    "id":  "pack_actions_01",
+    "version":  "1.0.0"
 }

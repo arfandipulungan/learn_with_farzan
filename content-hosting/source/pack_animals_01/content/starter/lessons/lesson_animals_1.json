@@ -1,0 +1,27 @@
+{
+    "steps":  [
+                  {
+                      "type":  0,
+                      "payload":  {
+                                      "itemId":  "vocab_animals_1"
+                                  }
+                  },
+                  {
+                      "type":  0,
+                      "payload":  {
+                                      "itemId":  "vocab_animals_2"
+                                  }
+                  }
+              ],
+    "id":  "lesson_animals_1",
+    "skills":  [
+                   1
+               ],
+    "order":  1,
+    "unitId":  "unit_animals_1",
+    "objective":  "Learn wild animals",
+    "objectiveId":  "obj_animals_1",
+    "estimatedMinutes":  5,
+    "contentVersion":  1,
+    "title":  "Lion \u0026 Elephant"
+}

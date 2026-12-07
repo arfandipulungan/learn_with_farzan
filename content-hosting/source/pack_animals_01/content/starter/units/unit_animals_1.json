@@ -1,0 +1,12 @@
+{
+    "id":  "unit_animals_1",
+    "lessonIds":  [
+                      "lesson_animals_1",
+                      "lesson_animals_2"
+                  ],
+    "iconKey":  "animals",
+    "level":  "starter",
+    "contentVersion":  1,
+    "order":  1,
+    "title":  "Wild Animals"
+}

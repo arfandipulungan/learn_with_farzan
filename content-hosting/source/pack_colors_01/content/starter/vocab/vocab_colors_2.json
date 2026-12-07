@@ -1,0 +1,17 @@
+{
+    "word":  "Blue",
+    "example":  {
+                    "id":  "Langitnya biru.",
+                    "en":  "The sky is blue."
+                },
+    "id":  "vocab_colors_2",
+    "meaningId":  "biru",
+    "audioKey":  "blue",
+    "tags":  [
+                 "color",
+                 "starter"
+             ],
+    "imageKey":  "blue",
+    "difficulty":  1,
+    "pronunciationHint":  "bloo"
+}

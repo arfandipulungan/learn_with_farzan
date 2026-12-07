@@ -1,0 +1,27 @@
+{
+    "steps":  [
+                  {
+                      "type":  0,
+                      "payload":  {
+                                      "itemId":  "vocab_fruits_1"
+                                  }
+                  },
+                  {
+                      "type":  0,
+                      "payload":  {
+                                      "itemId":  "vocab_fruits_2"
+                                  }
+                  }
+              ],
+    "id":  "lesson_fruits_1",
+    "skills":  [
+                   1
+               ],
+    "order":  1,
+    "unitId":  "unit_fruits_1",
+    "objective":  "Learn fruit names",
+    "objectiveId":  "obj_fruits_1",
+    "estimatedMinutes":  5,
+    "contentVersion":  1,
+    "title":  "Apple \u0026 Banana"
+}

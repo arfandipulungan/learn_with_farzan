@@ -1,0 +1,17 @@
+{
+    "word":  "Tiger",
+    "example":  {
+                    "id":  "Harimau lari cepat.",
+                    "en":  "The tiger runs fast."
+                },
+    "id":  "vocab_animals_3",
+    "meaningId":  "harimau",
+    "audioKey":  "tiger",
+    "tags":  [
+                 "animal",
+                 "starter"
+             ],
+    "imageKey":  "tiger",
+    "difficulty":  1,
+    "pronunciationHint":  "ty-ger"
+}

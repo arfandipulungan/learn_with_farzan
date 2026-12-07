@@ -1,0 +1,13 @@
+{
+    "id":  "unit_fruits_1",
+    "lessonIds":  [
+                      "lesson_fruits_1",
+                      "lesson_fruits_2",
+                      "lesson_fruits_3"
+                  ],
+    "iconKey":  "fruits",
+    "level":  "starter",
+    "contentVersion":  1,
+    "order":  1,
+    "title":  "Common Fruits"
+}

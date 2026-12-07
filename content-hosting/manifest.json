@@ -9,7 +9,7 @@
       "version": "1.0.0",
       "sizeBytes": 1024,
       "url": "packs/pack_animals_01_v1.0.0.zip",
-      "sha256": "53cf729257478a9d27ce403e597545bb4af1ab8aa54d05c1994b0bdb1b07caa5"
+      "sha256": "73f102b79b35caa869b9c924ee97d6663fdbcb54abf901c24184b99364ffa84e"
     },
     {
       "id": "pack_fruits_01",
@@ -19,7 +19,7 @@
       "version": "1.0.0",
       "sizeBytes": 1024,
       "url": "packs/pack_fruits_01_v1.0.0.zip",
-      "sha256": "3ab335a21ca6da5e2ebdda9fdc9f3ada443b7dcff4a0d14bfff4658b7bc37cd"
+      "sha256": "79ee63de228558ee0d9398d108fddad639c5b291f55e1b426f9c0a1f05bcaa72"
     },
     {
       "id": "pack_colors_01",
@@ -29,7 +29,7 @@
       "version": "1.0.0",
       "sizeBytes": 1024,
       "url": "packs/pack_colors_01_v1.0.0.zip",
-      "sha256": "e0910dde69a1324a434395fbb490e96cc8ae88fabfe2b0de8896e812c6aa9591"
+      "sha256": "0e25609ad155cd4f5b27dd9c82f874a46940a71cf66ef732845e360d152cf6b8"
     },
     {
       "id": "pack_actions_01",
@@ -39,7 +39,7 @@
       "version": "1.0.0",
       "sizeBytes": 1024,
       "url": "packs/pack_actions_01_v1.0.0.zip",
-      "sha256": "cc44d94d86e503865157436f278c3d61c0d4fa8ff12fd07dcda40b249e3916ff"
+      "sha256": "d8f870ba03a85df3593707461d4462f786dc22fb6f46cc140f301e49fac62ba7"
     },
     {
       "id": "pack_family_01",
@@ -49,7 +49,7 @@
       "version": "1.0.0",
       "sizeBytes": 1024,
       "url": "packs/pack_family_01_v1.0.0.zip",
-      "sha256": "99978d71f7822fa4aebb4b08f372fb5c6e3c61aaeBCDD2114AFA65100F2D8933"
+      "sha256": "b6af609936b8d3bd11d144f3524c2495b19fccbb6a27227b0f0cab6ffd34d8fc"
     },
     {
       "id": "pack_school_01",
@@ -59,7 +59,7 @@
       "version": "1.0.0",
       "sizeBytes": 1024,
       "url": "packs/pack_school_01_v1.0.0.zip",
-      "sha256": "25a2bf52d11032d98b08bc0a1dc71064b7b6d17303dda4faca0e924e25a54b3a"
+      "sha256": "3963505e7642bf6f294c94c320ba082401f289124077b8571f06d3557a66cca9"
     }
   ]
 }

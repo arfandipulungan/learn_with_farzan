@@ -1,0 +1,13 @@
+{
+    "id":  "unit_school_1",
+    "lessonIds":  [
+                      "lesson_school_1",
+                      "lesson_school_2",
+                      "lesson_school_3"
+                  ],
+    "iconKey":  "school",
+    "level":  "explorer",
+    "contentVersion":  1,
+    "order":  1,
+    "title":  "At School"
+}

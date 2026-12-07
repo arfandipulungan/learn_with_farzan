@@ -1,0 +1,21 @@
+{
+    "steps":  [
+                  {
+                      "type":  0,
+                      "payload":  {
+                                      "itemId":  "vocab_actions_4"
+                                  }
+                  }
+              ],
+    "id":  "lesson_actions_2",
+    "skills":  [
+                   1
+               ],
+    "order":  2,
+    "unitId":  "unit_actions_1",
+    "objective":  "Learn daily verbs",
+    "objectiveId":  "obj_actions_2",
+    "estimatedMinutes":  5,
+    "contentVersion":  1,
+    "title":  "Eat, Drink, Sleep"
+}

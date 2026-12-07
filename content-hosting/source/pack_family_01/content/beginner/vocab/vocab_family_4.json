@@ -1,0 +1,17 @@
+{
+    "word":  "Brother",
+    "example":  {
+                    "id":  "Kakakku bermain.",
+                    "en":  "My brother plays."
+                },
+    "id":  "vocab_family_4",
+    "meaningId":  "kakak laki-laki",
+    "audioKey":  "brother",
+    "tags":  [
+                 "family",
+                 "beginner"
+             ],
+    "imageKey":  "brother",
+    "difficulty":  2,
+    "pronunciationHint":  "bruh-ther"
+}

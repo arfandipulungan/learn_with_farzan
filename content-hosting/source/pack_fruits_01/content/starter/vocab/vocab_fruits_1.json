@@ -1,0 +1,17 @@
+{
+    "word":  "Apple",
+    "example":  {
+                    "id":  "Saya makan apel.",
+                    "en":  "I eat an apple."
+                },
+    "id":  "vocab_fruits_1",
+    "meaningId":  "apel",
+    "audioKey":  "apple",
+    "tags":  [
+                 "fruit",
+                 "starter"
+             ],
+    "imageKey":  "apple",
+    "difficulty":  1,
+    "pronunciationHint":  "ae-puhl"
+}

@@ -1,0 +1,17 @@
+{
+    "word":  "Desk",
+    "example":  {
+                    "id":  "Mejaku bersih.",
+                    "en":  "My desk is clean."
+                },
+    "id":  "vocab_school_3",
+    "meaningId":  "meja",
+    "audioKey":  "desk",
+    "tags":  [
+                 "school",
+                 "explorer"
+             ],
+    "imageKey":  "desk",
+    "difficulty":  3,
+    "pronunciationHint":  "desk"
+}

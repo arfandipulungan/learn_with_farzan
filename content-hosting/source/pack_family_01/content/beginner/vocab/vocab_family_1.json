@@ -1,0 +1,17 @@
+{
+    "word":  "Father",
+    "example":  {
+                    "id":  "Ayahku tinggi.",
+                    "en":  "My father is tall."
+                },
+    "id":  "vocab_family_1",
+    "meaningId":  "ayah",
+    "audioKey":  "father",
+    "tags":  [
+                 "family",
+                 "beginner"
+             ],
+    "imageKey":  "father",
+    "difficulty":  2,
+    "pronunciationHint":  "fah-ther"
+}

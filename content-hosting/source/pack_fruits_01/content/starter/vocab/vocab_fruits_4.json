@@ -1,0 +1,17 @@
+{
+    "word":  "Mango",
+    "example":  {
+                    "id":  "Mangga itu manis.",
+                    "en":  "Mango is sweet."
+                },
+    "id":  "vocab_fruits_4",
+    "meaningId":  "mangga",
+    "audioKey":  "mango",
+    "tags":  [
+                 "fruit",
+                 "starter"
+             ],
+    "imageKey":  "mango",
+    "difficulty":  1,
+    "pronunciationHint":  "mang-goh"
+}

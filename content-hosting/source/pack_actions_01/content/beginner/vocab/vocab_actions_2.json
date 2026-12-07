@@ -1,0 +1,17 @@
+{
+    "word":  "Jump",
+    "example":  {
+                    "id":  "Kucing bisa lompat.",
+                    "en":  "The cat can jump."
+                },
+    "id":  "vocab_actions_2",
+    "meaningId":  "lompat",
+    "audioKey":  "jump",
+    "tags":  [
+                 "action",
+                 "beginner"
+             ],
+    "imageKey":  "jump",
+    "difficulty":  2,
+    "pronunciationHint":  "juhmp"
+}

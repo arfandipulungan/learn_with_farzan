@@ -1,0 +1,17 @@
+{
+    "word":  "Yellow",
+    "example":  {
+                    "id":  "Matahari kuning.",
+                    "en":  "The sun is yellow."
+                },
+    "id":  "vocab_colors_3",
+    "meaningId":  "kuning",
+    "audioKey":  "yellow",
+    "tags":  [
+                 "color",
+                 "starter"
+             ],
+    "imageKey":  "yellow",
+    "difficulty":  1,
+    "pronunciationHint":  "yel-oh"
+}

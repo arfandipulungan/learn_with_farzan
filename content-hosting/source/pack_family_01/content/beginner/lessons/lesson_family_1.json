@@ -1,0 +1,33 @@
+{
+    "steps":  [
+                  {
+                      "type":  0,
+                      "payload":  {
+                                      "itemId":  "vocab_family_1"
+                                  }
+                  },
+                  {
+                      "type":  0,
+                      "payload":  {
+                                      "itemId":  "vocab_family_2"
+                                  }
+                  },
+                  {
+                      "type":  0,
+                      "payload":  {
+                                      "itemId":  "vocab_family_3"
+                                  }
+                  }
+              ],
+    "id":  "lesson_family_1",
+    "skills":  [
+                   1
+               ],
+    "order":  1,
+    "unitId":  "unit_family_1",
+    "objective":  "Learn family members",
+    "objectiveId":  "obj_family_1",
+    "estimatedMinutes":  5,
+    "contentVersion":  1,
+    "title":  "Father, Mother, Sister"
+}

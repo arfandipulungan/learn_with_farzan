@@ -1,0 +1,33 @@
+{
+    "steps":  [
+                  {
+                      "type":  0,
+                      "payload":  {
+                                      "itemId":  "vocab_actions_1"
+                                  }
+                  },
+                  {
+                      "type":  0,
+                      "payload":  {
+                                      "itemId":  "vocab_actions_2"
+                                  }
+                  },
+                  {
+                      "type":  0,
+                      "payload":  {
+                                      "itemId":  "vocab_actions_3"
+                                  }
+                  }
+              ],
+    "id":  "lesson_actions_1",
+    "skills":  [
+                   1
+               ],
+    "order":  1,
+    "unitId":  "unit_actions_1",
+    "objective":  "Learn movement verbs",
+    "objectiveId":  "obj_actions_1",
+    "estimatedMinutes":  5,
+    "contentVersion":  1,
+    "title":  "Run, Jump, Walk"
+}
