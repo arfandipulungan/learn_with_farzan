@@ -1,65 +1,54 @@
 {
-  "version": 1,
+  "schema": 1,
+  "minAppVersion": "1.0.0",
   "packs": [
     {
       "id": "pack_animals_01",
+      "version": 1,
       "title": "Animals & Nature",
-      "description": "Learn names of wild animals, domestic animals, and nature words.",
-      "level": "starter",
-      "version": "1.0.0",
-      "sizeBytes": 1024,
-      "url": "packs/pack_animals_01_v1.0.0.zip",
-      "sha256": "73f102b79b35caa869b9c924ee97d6663fdbcb54abf901c24184b99364ffa84e"
+      "sizeBytes": 2048,
+      "sha256": "d92f108c99ed50dd40ada17e0b08eb8c50a00376af1528ec92bd3c552ecb55c7",
+      "url": "packs/pack_animals_01_v1.0.0.zip"
     },
     {
       "id": "pack_fruits_01",
+      "version": 1,
       "title": "Fruits & Colors",
-      "description": "Learn fruit names and colors.",
-      "level": "starter",
-      "version": "1.0.0",
-      "sizeBytes": 1024,
-      "url": "packs/pack_fruits_01_v1.0.0.zip",
-      "sha256": "79ee63de228558ee0d9398d108fddad639c5b291f55e1b426f9c0a1f05bcaa72"
+      "sizeBytes": 2048,
+      "sha256": "5446919bbc7da6de819ca72b3067a08ac0958b8a37b4f4df5ababe8e4827ddc9",
+      "url": "packs/pack_fruits_01_v1.0.0.zip"
     },
     {
       "id": "pack_colors_01",
+      "version": 1,
       "title": "Colors & Shapes",
-      "description": "Learn basic colors and shapes.",
-      "level": "starter",
-      "version": "1.0.0",
-      "sizeBytes": 1024,
-      "url": "packs/pack_colors_01_v1.0.0.zip",
-      "sha256": "0e25609ad155cd4f5b27dd9c82f874a46940a71cf66ef732845e360d152cf6b8"
+      "sizeBytes": 2048,
+      "sha256": "7b5d2938c5cace0b44a186dbdbf98441030782c644bae01a35e6e54a9aa601ab",
+      "url": "packs/pack_colors_01_v1.0.0.zip"
     },
     {
       "id": "pack_actions_01",
+      "version": 1,
       "title": "Action Words",
-      "description": "Learn daily action verbs.",
-      "level": "beginner",
-      "version": "1.0.0",
-      "sizeBytes": 1024,
-      "url": "packs/pack_actions_01_v1.0.0.zip",
-      "sha256": "d8f870ba03a85df3593707461d4462f786dc22fb6f46cc140f301e49fac62ba7"
+      "sizeBytes": 2048,
+      "sha256": "fb3c5970faaae1fa541ab4f668b9b8959f9fb9c5cdd3d451df6817e35be7bd91",
+      "url": "packs/pack_actions_01_v1.0.0.zip"
     },
     {
       "id": "pack_family_01",
+      "version": 1,
       "title": "Family & Friends",
-      "description": "Learn family member names.",
-      "level": "beginner",
-      "version": "1.0.0",
-      "sizeBytes": 1024,
-      "url": "packs/pack_family_01_v1.0.0.zip",
-      "sha256": "b6af609936b8d3bd11d144f3524c2495b19fccbb6a27227b0f0cab6ffd34d8fc"
+      "sizeBytes": 2048,
+      "sha256": "72e96dd7a3b767f0e767fb76ef4ef28983adc4365abad42787281358efd35f85",
+      "url": "packs/pack_family_01_v1.0.0.zip"
     },
     {
       "id": "pack_school_01",
+      "version": 1,
       "title": "School Life",
-      "description": "Learn school objects and activities.",
-      "level": "explorer",
-      "version": "1.0.0",
-      "sizeBytes": 1024,
-      "url": "packs/pack_school_01_v1.0.0.zip",
-      "sha256": "3963505e7642bf6f294c94c320ba082401f289124077b8571f06d3557a66cca9"
+      "sizeBytes": 2048,
+      "sha256": "cbb1b74b19f304f087edaf245839e9076e05f083dd6d6d158443d3097e8cc35f",
+      "url": "packs/pack_school_01_v1.0.0.zip"
     }
   ]
 }
