@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "packs": [
+    {
+      "id": "pack_animals_01",
+      "title": "Animals & Nature",
+      "description": "Learn names of wild animals, domestic animals, and nature words.",
+      "level": "starter",
+      "version": "1.0.0",
+      "sizeBytes": 1024,
+      "url": "packs/pack_animals_01_v1.0.0.zip",
+      "sha256": "53cf729257478a9d27ce403e597545bb4af1ab8aa54d05c1994b0bdb1b07caa5"
+    }
+  ]
+}
